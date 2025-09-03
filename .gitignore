@@ -45,3 +45,11 @@ Thumbs.db
 # SaaS Boilerplate
 .saas-boilerplate
 .nx/cache
+
+
+# Environment files
+.env
+.env.*
+*.env
+packages/*/.env*
+packages/*/*.env
